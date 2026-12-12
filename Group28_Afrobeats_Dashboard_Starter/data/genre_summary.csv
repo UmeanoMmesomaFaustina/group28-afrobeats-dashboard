@@ -1,0 +1,5 @@
+genre,mean_popularity,median_popularity,std_popularity,track_count,mean_danceability,median_danceability,std_danceability,mean_energy,median_energy,std_energy,mean_tempo,median_tempo,std_tempo
+Afrobeat,24.388,21,10.501,998,0.669,0.69,0.124,0.703,0.727,0.175,119.263,115.816,26.298
+Blues,32.693,35,27.213,937,0.566,0.579,0.15,0.567,0.57,0.217,114.713,113.061,30.262
+Hip-Hop,38.083,58,32.518,991,0.736,0.753,0.119,0.682,0.69,0.146,116.57,106.998,29.311
+R&B,38.509,43,18.869,938,0.615,0.626,0.142,0.627,0.624,0.198,122.631,122.72,28.277
